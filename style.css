@@ -1,0 +1,104 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f6fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2f3640;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Section Titles */
+section h2 {
+    color: #2f3640;
+    border-bottom: 2px solid #44bd32;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Lists */
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Project Subtitles */
+section h3 {
+    margin-top: 15px;
+    color: #273c75;
+}
+
+/* Contact */
+section p a {
+    color: #44bd32;
+    text-decoration: none;
+}
+
+section p a:hover {
+    text-decoration: underline;
+}
+
+/* Hover effect for project items */
+section ul li:hover {
+    transform: scale(1.03);
+    transition: transform 0.3s ease;
+    color: #44bd32;
+}
+
+/* Section spacing for small screens */
+@media (max-width: 768px) {
+    section {
+        margin: 20px 15px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+}
+
+/* Smooth scroll for anchors */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Optional: subtle shadow hover on sections */
+section:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    transition: box-shadow 0.3s ease;
+}
